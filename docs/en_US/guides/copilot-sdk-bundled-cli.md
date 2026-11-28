@@ -31,6 +31,20 @@ console.log(result?.data.content);
 await client.stop();
 ```
 
+### Configure telemetry
+
+Set an OpenTelemetry Protocol (OTLP) endpoint in the client options to send telemetry to a collector, such as a local collector listening on port `4318`:
+
+```typescript
+import { CopilotClient } from "@github/copilot-sdk";
+
+const client = new CopilotClient({
+    telemetry: {
+        otlpEndpoint: "http://localhost:4318",
+    },
+});
+```
+
 See the SDK's README for language-specific installation steps, prerequisites, and complete examples:
 
 - [Node.js](https://github.com/github/copilot-sdk/tree/main/nodejs/README.md)
@@ -295,3 +309,19 @@ copilot --headless --host 0.0.0.0 --port 4321
 ```
 
 Binding to `0.0.0.0` can make the CLI reachable by other devices on the network. Use it only in a controlled environment with suitable network restrictions; do not expose it directly to the public internet.
+
+Connect an SDK client to the headless CLI with `cliUrl`:
+
+```typescript
+import { CopilotClient, approveAll } from "@github/copilot-sdk";
+
+const client = new CopilotClient({
+    cliUrl: "localhost:4321",
+});
+
+const session = await client.createSession({
+    onPermissionRequest: approveAll,
+});
+```
+
+`approveAll` automatically approves permission requests. Use it only when you trust the session and its environment; do not use it with an untrusted or network-exposed CLI.
