@@ -40,6 +40,174 @@ See the SDK's README for language-specific installation steps, prerequisites, an
 - [.NET](https://github.com/github/copilot-sdk/tree/main/dotnet/README.md)
 - [Java](https://github.com/github/copilot-sdk/tree/main/java/README.md)
 
+## Build a command-line app
+
+Create an ES module project and install the TypeScript SDK and runner:
+
+```bash
+mkdir copilot-demo && cd copilot-demo
+npm init -y --init-type module
+npm install @github/copilot-sdk tsx
+```
+
+Create `index.ts`:
+
+```typescript
+import { CopilotClient } from "@github/copilot-sdk";
+
+const client = new CopilotClient();
+const session = await client.createSession({ model: "auto" });
+
+const response = await session.sendAndWait({ prompt: "What is 2 + 2?" });
+console.log(response?.data.content);
+
+await client.stop();
+process.exit(0);
+```
+
+Run the app:
+
+```bash
+npx tsx index.ts
+```
+
+The response should include `4`.
+
+### Stream responses
+
+Set `streaming: true` and listen for message delta events so the response appears as it is generated:
+
+```typescript
+import { CopilotClient } from "@github/copilot-sdk";
+
+const client = new CopilotClient();
+const session = await client.createSession({
+    model: "auto",
+    streaming: true,
+});
+
+session.on("assistant.message_delta", (event) => {
+    process.stdout.write(event.data.deltaContent);
+});
+
+session.on("session.idle", () => {
+    console.log();
+});
+
+await session.sendAndWait({ prompt: "Tell me a short joke" });
+await client.stop();
+process.exit(0);
+```
+
+### Add a custom tool
+
+Custom tools let Copilot call code from your application. This example defines a mock weather tool for Seattle and Tokyo; it generates sample values rather than querying a live weather service:
+
+```typescript
+import { CopilotClient, defineTool } from "@github/copilot-sdk";
+
+const getWeather = defineTool("get_weather", {
+    description: "Get the current weather for a city",
+    parameters: {
+        type: "object",
+        properties: {
+            city: { type: "string", description: "The city name" },
+        },
+        required: ["city"],
+    },
+    handler: async ({ city }) => {
+        const conditions = ["sunny", "cloudy", "rainy", "partly cloudy"];
+        const temperature = Math.floor(Math.random() * 30) + 50;
+        const condition = conditions[Math.floor(Math.random() * conditions.length)];
+        return { city, temperature: `${temperature}°F`, condition };
+    },
+});
+
+const client = new CopilotClient();
+const session = await client.createSession({
+    model: "auto",
+    streaming: true,
+    tools: [getWeather],
+});
+
+session.on("assistant.message_delta", (event) => {
+    process.stdout.write(event.data.deltaContent);
+});
+
+await session.sendAndWait({
+    prompt: "What's the weather like in Seattle and Tokyo?",
+});
+
+await client.stop();
+process.exit(0);
+```
+
+When Copilot decides to use the tool, it sends parameters such as `city`, the SDK runs the handler, and Copilot incorporates the returned result into its response.
+
+### Build an interactive assistant
+
+Combine the weather tool with a prompt loop to create an assistant that can handle multiple questions in one session. Save this example as `weather-assistant.ts`:
+
+```typescript
+import { CopilotClient, defineTool } from "@github/copilot-sdk";
+import * as readline from "node:readline/promises";
+import { stdin, stdout } from "node:process";
+
+const getWeather = defineTool("get_weather", {
+    description: "Get the current weather for a city",
+    parameters: {
+        type: "object",
+        properties: {
+            city: { type: "string", description: "The city name" },
+        },
+        required: ["city"],
+    },
+    handler: async ({ city }) => {
+        const conditions = ["sunny", "cloudy", "rainy", "partly cloudy"];
+        const temperature = Math.floor(Math.random() * 30) + 50;
+        const condition = conditions[Math.floor(Math.random() * conditions.length)];
+        return { city, temperature: `${temperature}°F`, condition };
+    },
+});
+
+const client = new CopilotClient();
+const session = await client.createSession({
+    model: "auto",
+    streaming: true,
+    tools: [getWeather],
+});
+const readlineInterface = readline.createInterface({ input: stdin, output: stdout });
+
+session.on("assistant.message_delta", (event) => {
+    process.stdout.write(event.data.deltaContent);
+});
+
+try {
+    console.log("Weather Assistant (type 'exit' to quit)");
+    console.log("Try: What's the weather in Paris?\n");
+
+    while (true) {
+        const input = await readlineInterface.question("You: ");
+        if (input.trim().toLowerCase() === "exit") {
+            break;
+        }
+
+        process.stdout.write("Assistant: ");
+        await session.sendAndWait({ prompt: input });
+        console.log("\n");
+    }
+} finally {
+    readlineInterface.close();
+    await client.stop();
+}
+```
+
+Run it with:
+
+```bash
+npx tsx weather-assistant.ts
+```
+
 ## Choose an authentication approach
 
 You can use the user's existing Copilot sign-in, pass a GitHub token through the `COPILOT_GITHUB_TOKEN` environment variable, or configure a supported model provider with your own API key. Keep tokens and API keys in secure configuration; do not hardcode them in an application or commit them to source control.
