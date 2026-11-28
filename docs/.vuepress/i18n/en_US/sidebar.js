@@ -8,6 +8,9 @@ const getStarted = {
 const guides = {
   text: 'Guides',
   children: [
+    '/copilot-sdk-byok/',
+    '/copilot-sdk-bundled-cli/',
+    '/using-the-github-copilot-app/',
     '/installing-trollstore/',
     '/sideloading-apps/',
     '/blocking-jailbreak-detection/',

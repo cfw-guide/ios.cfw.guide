@@ -1,3 +1,11 @@
+```text
+  .----------.
+ /  cfw guide \
+|  iOS modding |
+ \            /
+  '----------'
+```
+
 ## ios.cfw.guide
 A complete iOS modding guide, from stock to jailbroken.
 

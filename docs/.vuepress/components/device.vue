@@ -15,7 +15,7 @@
         </tr>
     </table>
 
-    <a :href="`https://appledb.dev/device/${fm.key.replace(/ /g,'-')}.html`" target="_blank">{{ themeLocaleData.table.showMore }}</a>
+    <a :href="`https://appledb.dev/device/${fm.key.replace(/ /g,'-')}.html`" target="_blank" rel="noopener noreferrer">{{ themeLocaleData.table.showMore }}</a>
     <h2 v-if="findOsVersion.verStr || findOsVersion.imgUrl">{{ themeLocaleData.firmwareSelection.findiOSVersion.title.format({ osStr: latestOs.osStr }) }}</h2>
     <div v-if="findOsVersion.verStr" v-html="themeLocaleData.firmwareSelection.findiOSVersion.instructions[fm.devType == 'Apple TV' ? 'tv' : 'ios'].format({ verStr: findOsVersion.verStr }).md()"></div>
     <div v-if="findOsVersion.imgUrl" class="custom-container tip"><p>

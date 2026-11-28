@@ -15,6 +15,18 @@ module.exports = [
         link: '/blocking-jailbreak-detection/',
       },
       {
+        text: 'GitHub Copilot app',
+        link: '/using-the-github-copilot-app/',
+      },
+      {
+        text: 'Copilot SDK setup',
+        link: '/copilot-sdk-bundled-cli/',
+      },
+      {
+        text: 'Copilot SDK BYOK',
+        link: '/copilot-sdk-byok/',
+      },
+      {
         text: 'Installing TrollStore',
         link: '/installing-trollstore/',
       },
