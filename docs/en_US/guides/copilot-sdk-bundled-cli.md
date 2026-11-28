@@ -45,6 +45,21 @@ const client = new CopilotClient({
 });
 ```
 
+For local JSON Lines output instead, configure the file exporter:
+
+```typescript
+import { CopilotClient } from "@github/copilot-sdk";
+
+const client = new CopilotClient({
+    telemetry: {
+        filePath: "./traces.jsonl",
+        exporterType: "file",
+    },
+});
+```
+
+Keep trace files in a suitable location and handle them as potentially sensitive data.
+
 See the SDK's README for language-specific installation steps, prerequisites, and complete examples:
 
 - [Node.js](https://github.com/github/copilot-sdk/tree/main/nodejs/README.md)
