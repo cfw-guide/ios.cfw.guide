@@ -99,6 +99,45 @@ await client.stop();
 process.exit(0);
 ```
 
+### Set system instructions
+
+Pass `systemMessage` when creating a session to provide instructions that guide the assistant's responses throughout that session:
+
+```typescript
+import { CopilotClient } from "@github/copilot-sdk";
+
+const client = new CopilotClient();
+const session = await client.createSession({
+    model: "auto",
+    systemMessage: {
+        content: "You are a helpful assistant for our engineering team. Always be concise.",
+    },
+});
+```
+
+You can also customize individual instruction sections by replacing, removing, or appending content:
+
+```typescript
+const customizedSession = await client.createSession({
+    model: "auto",
+    systemMessage: {
+        mode: "customize",
+        sections: {
+            tone: {
+                action: "replace",
+                content: "Respond in a warm, professional tone. Be thorough in explanations.",
+            },
+            code_change_rules: { action: "remove" },
+            guidelines: {
+                action: "append",
+                content: "\n* Always cite data sources",
+            },
+        },
+        content: "Focus on financial analysis and reporting.",
+    },
+});
+```
+
 ### Add a custom tool
 
 Custom tools let Copilot call code from your application. This example defines a mock weather tool for Seattle and Tokyo; it generates sample values rather than querying a live weather service:
@@ -208,6 +247,27 @@ Run it with:
 npx tsx weather-assistant.ts
 ```
 
+### Connect to an MCP server
+
+You can make an HTTP MCP server available to a session by adding it to `mcpServers` when creating the session:
+
+```typescript
+import { CopilotClient } from "@github/copilot-sdk";
+
+const client = new CopilotClient();
+const session = await client.createSession({
+    model: "auto",
+    mcpServers: {
+        github: {
+            type: "http",
+            url: "https://api.githubcopilot.com/mcp/",
+        },
+    },
+});
+```
+
+Use an MCP endpoint you trust and configure any required authentication according to that server's instructions.
+
 ## Choose an authentication approach
 
 You can use the user's existing Copilot sign-in, pass a GitHub token through the `COPILOT_GITHUB_TOKEN` environment variable, or configure a supported model provider with your own API key. Keep tokens and API keys in secure configuration; do not hardcode them in an application or commit them to source control.
@@ -219,3 +279,19 @@ For details, see the [GitHub OAuth setup](https://docs.github.com/en/copilot/how
 For conversations users need to continue later, assign a stable session ID when creating the session and use that ID to resume it. Session data is stored locally under the user's Copilot session-state directory.
 
 For more advanced deployment patterns, see the official guides for [backend services](https://docs.github.com/en/copilot/how-tos/copilot-sdk/setup/backend-services) and [session persistence](https://docs.github.com/en/copilot/how-tos/copilot-sdk/features/session-persistence).
+
+## Run the CLI in headless mode
+
+Start the Copilot CLI in headless mode on port `4321`:
+
+```bash
+copilot --headless --port 4321
+```
+
+To listen on all network interfaces, specify a host:
+
+```bash
+copilot --headless --host 0.0.0.0 --port 4321
+```
+
+Binding to `0.0.0.0` can make the CLI reachable by other devices on the network. Use it only in a controlled environment with suitable network restrictions; do not expose it directly to the public internet.
