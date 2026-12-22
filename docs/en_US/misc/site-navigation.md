@@ -109,10 +109,10 @@ sidebar: false
 -   <router-link to="/updating-blobless-alternate">Updating (Blobless) (Alternate Method)</router-link>
 -   <router-link to="/updating-blobless-nonjailbroken">Updating (Blobless) (Non-Jailbroken)</router-link>
 -   <router-link to="/updating-blobless-advanced">Updating (Blobless) (Advanced)</router-link>
--   <router-link to="/updating-to-27-3">Updating to 27.3</router-link>
--   <router-link to="/updating-to-26-7-4">Updating to 26.7.4</router-link>
--   <router-link to="/updating-to-18-7-12">Updating to 18.7.12</router-link>
--   <router-link to="/updating-to-17-7-11">Updating to 17.7.11</router-link>
+-   <router-link to="/updating-to-27-3-1">Updating to 27.3.1</router-link>
+-   <router-link to="/updating-to-26-7-5">Updating to 26.7.5</router-link>
+-   <router-link to="/updating-to-18-7-13">Updating to 18.7.13</router-link>
+-   <router-link to="/updating-to-17-7-12">Updating to 17.7.12</router-link>
 -   <router-link to="/updating-to-16-7-16">Updating to 16.7.16</router-link>
 -   <router-link to="/updating-to-15-8-8">Updating to 15.8.8</router-link>
 -   <router-link to="/updating-to-12-5-8">Updating to 12.5.8</router-link>

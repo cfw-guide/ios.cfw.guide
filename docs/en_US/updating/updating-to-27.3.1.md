@@ -1,8 +1,9 @@
 ---
 lang: en_US
-title: Updating to 27.3
-permalink: /updating-to-27-3
+title: Updating to 27.3.1
+permalink: /updating-to-27-3-1
 redirect_from:
+    - /updating-to-27-3
     - /updating-to-27-2-1
     - /updating-to-27-2
     - /updating-to-27-0
