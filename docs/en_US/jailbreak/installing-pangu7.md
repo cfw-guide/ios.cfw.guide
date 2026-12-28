@@ -68,6 +68,8 @@ While this section is *technically* optional, many modern repositories **will no
 
 You will bootloop if you jailbreak your device while in a dark space
 
+Yes, this is serious. This is due to a bug in the ambient light sensor handling in the older untether included with the Windows 1.0-en build.
+
 :::
 
 ### Downloads
