@@ -34,7 +34,7 @@ Installing TrollStore is a process which varies depending on what device and iOS
 
 ::: danger
 
-If your device is on iOS 14.0 *beta 1* or earlier, is running iOS 16.7.x (excluding 16.7 RC (20H18)), or is running iOS 17.0.1 or newer, it will **never** be supported by TrollStore.
+If your device is on iOS/iPadOS 14.0 *beta 1* or earlier, is running iOS/iPadOS 16.7.x (excluding 16.7 RC (20H18)), or is running iOS/iPadOS 17.0.1 or newer, it is not supported by TrollStore.
 
 :::
 
