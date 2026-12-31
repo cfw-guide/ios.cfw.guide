@@ -30,6 +30,17 @@ Download the following `.ipa` files **onto your iOS device**:
 1. Go to [https://api.jailbreaks.app/troll64e](https://api.jailbreaks.app/troll64e)
 1. Tap `Install`
 
+::: warning
+
+Some Internet Service Providers are known to block the jailbreaks.app website, which includes the website that is used for TrollHelperOTA.
+
+If your ISP blocks the jailbreaks.app website, you can try the following in order to be able to access it:
+  - Enabling a VPN
+  - Trying a cellular hotspot connection
+  - Trying a different network altogether
+
+:::
+
 An app named `GTA Car Tracker` will now install to your iOS device, this app is TrollHelper, however.
 
 ## Installing TrollStore
