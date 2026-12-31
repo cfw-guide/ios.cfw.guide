@@ -25,26 +25,26 @@ Note that the doubleh3lix jailbreak is <router-link to="/types-of-jailbreak/#sem
 
 Due to how custom applications are installed to the device, in most cases you will need to reinstall the doubleh3lix jailbreak application to your device every 7 days from your computer.
 
-We will use the PlumeImpactor tool to install the doubleh3lix jailbreak application to your iOS device for use in the next step.
+We will use the iloader tool to install the doubleh3lix jailbreak application to your iOS device for use in the next step.
 
 ## Downloads
 
 - The latest version of [doubleh3lix](https://doubleh3lix.tihmstar.net/ipa/doubleH3lix-RC8.ipa)
-- The latest version of [PlumeImpactor](https://github.com/khcrysalis/PlumeImpactor/releases/latest)
+- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.0)
 - The latest version of [iTunes](https://www.apple.com/itunes/download/win64) if on Windows.
 
 ## Installing the application
 
 1. Plug your iOS device into your computer
     - Make sure your computer is trusted and allowed to view the contents of your device
-1. Open PlumeImpactor
-1. Go to `Settings` -> `Sign In`
-1. Enter in your Apple Account and Password
-1. Close the Settings and Sign In windows
-1. Drag and drop the doubleh3lix `.ipa` file into PlumeImpactor
-1. Click `Install`
+1. Open iloader
+1. Select the device that you are trying to sideload Amethyst to, then click `Next`
+1. Enter in your Apple Account and Password, then click `Login`
+    - If you are planning to use iloader to sideload on a different device, it is also recommended to toggle on `Save Credentials` before logging in
+1. Drag and drop the doubleh3lix `.ipa` file into iloader
+1. Click `Install App`
 
-The app will now install to your iOS device.
+The doubleh3lix app will now install to your iOS device.
 
 ## Trusting the application
 

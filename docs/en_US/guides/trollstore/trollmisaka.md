@@ -18,7 +18,7 @@ If you **are not** using an A8(X) iPad on 15.7.2 to 15.8.6, you should check the
 
 If you **are** using an A8(X) iPad on 15.7.2 to 15.8.6, you can either:
 - Follow <router-link to="/installing-trollstore-trollrestore">Installing TrollStore (TrollRestore)</router-link> (A computer is outright *required*, Find My must also be disabled)
-- Follow <router-link to="/installing-dopamine-plumeimpactor">Installing Dopamine (PlumeImpactor)</router-link> (Recommended if your goal is to jailbreak to begin with)
+- Follow <router-link to="/installing-dopamine">Installing Dopamine</router-link> (Recommended if your goal is to jailbreak to begin with)
 - Continue to follow this guide (Only recommended if you don't want to disable Find My *and* do not want to jailbreak)
 
 :::
@@ -27,22 +27,22 @@ If you **are** using an A8(X) iPad on 15.7.2 to 15.8.6, you can either:
 
 - A device running iOS/iPadOS 14.0 to 15.8.6
 - The Tips app installed to your device
-- The latest version of [PlumeImpactor](https://github.com/khcrysalis/PlumeImpactor/releases/latest)
-- The latest version of [iTunes](https://www.apple.com/itunes/download/win64) if on Windows.
 - The latest version of [TrollMisaka](https://github.com/straight-tamago/TrollMisaka/releases/latest)
+- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.0)
+- The latest version of [iTunes](https://www.apple.com/itunes/download/win64) if on Windows.
 
 ## Installing the application
 
-1. Plug your iOS device into your computer
+1. Plug your iOS/iPadOS device into your computer
     - Make sure your computer is trusted and allowed to view the contents of your device
-1. Open PlumeImpactor
-1. Go to `Settings` -> `Sign In`
-1. Enter in your Apple Account and Password
-1. Close the Settings and Sign In windows
-1. Drag and drop the TrollMisaka `.ipa` file into PlumeImpactor
-1. Click `Install`
+1. Open iloader
+1. Select the device that you are trying to sideload Amethyst to, then click `Next`
+1. Enter in your Apple Account and Password, then click `Login`
+    - If you are planning to use iloader to sideload on a different device, it is also recommended to toggle on `Save Credentials` before logging in
+1. Drag and drop the TrollMisaka `.ipa` file into iloader
+1. Click `Install App`
 
-The app will now install to your iOS device.
+The TrollMisaka app will now install to your iOS/iPadOS device.
 
 ## Trusting the application
 

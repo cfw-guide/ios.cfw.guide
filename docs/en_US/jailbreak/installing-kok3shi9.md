@@ -28,22 +28,32 @@ If you are using a 32-bit device, you should instead follow <router-link to="/us
 
 ## Downloads
 
-- The latest version of [kok3shi9](https://web.archive.org/web/20250831054016/https://kok3shidoll.github.io/download/kokeshi/v5/kok3shi9_v5.0.3.ipa) from archive.org
-- The latest version of [PlumeImpactor](https://github.com/khcrysalis/PlumeImpactor/releases/latest)
+<div class="custom-container tip" id="ifJailbreaksAppSigned"><p>
+kok3shi9 is currently signed at <a href="https://jailbreaks.app/" target="_blank">jailbreaks.app</a> for easy installation without a computer.
+</p></div>
+
+- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.0)
 - The latest version of [iTunes](https://www.apple.com/itunes/download/win64) if on Windows.
 
-## Installing the application
+::: details (Alternative) Direct kok3shi9 Download
+
+While iloader will automatically download the latest version of kok3shi9 when you sideload it, if you are choosing to use a different sideloading utility to install kok3shi9, you'll need to manually download the latest version of [kok3shi9](https://web.archive.org/web/20250831054016/https://kok3shidoll.github.io/download/kokeshi/v5/kok3shi9_v5.0.3.ipa).
+
+If you are following this guide using iloader, you should just proceed as normal.
+
+:::
+
+### Installing the application
 
 1. Plug your iOS device into your computer
     - Make sure your computer is trusted and allowed to view the contents of your device
-1. Open PlumeImpactor
-1. Go to `Settings` -> `Sign In`
-1. Enter in your Apple Account and Password
-1. Close the Settings and Sign In windows
-1. Drag and drop the kok3shi9 `.ipa` file into PlumeImpactor
-1. Click `Install`
+1. Open iloader
+1. Select the device that you are trying to sideload kok3shi9 to, then click `Next`
+1. Enter in your Apple Account and Password, then click `Login`
+    - If you are planning to use iloader to sideload on a different device, it is also recommended to toggle on `Save Credentials` before logging in
+1. Click `kok3shi9`, then click `Install App`
 
-The app will now install to your iOS device.
+The kok3shi9 app will now install to your iOS device.
 
 ## Trusting the application
 

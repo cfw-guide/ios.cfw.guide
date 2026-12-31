@@ -1,7 +1,7 @@
 ---
 lang: en_US
 title: Installing Dopamine
-description: Guide to installing Dopamine using PlumeImpactor
+description: Guide to installing Dopamine using iloader
 permalink: /installing-dopamine
 pkgman: sileo
 extra_contributors:
@@ -47,29 +47,35 @@ Unless jailbreaks.app is signed, this guide requires a computer.
 ## Downloads
 
 <div class="custom-container tip" id="ifJailbreaksAppSigned"><p>
-Dopamine 2.5b4 is currently signed at <a href="https://jailbreaks.app/" target="_blank">jailbreaks.app</a> for easy installation without a computer.
+Dopamine is currently signed at <a href="https://jailbreaks.app/" target="_blank">jailbreaks.app</a> for easy installation without a computer.
 </p></div>
 
-- The latest version of [PlumeImpactor](https://github.com/khcrysalis/PlumeImpactor/releases/latest)
+- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.0)
 - The latest version of [iTunes](https://www.apple.com/itunes/download/win64) if on Windows.
-- The latest version of [Dopamine](https://ellekit.space/dopamine)
+
+::: details (Alternative) Direct Dopamine Download
+
+While iloader will automatically download the latest version of Dopamine when you sideload it, if you are choosing to use a different sideloading utility to install Dopamine, you'll need to manually download the latest version of [Dopamine](https://ellekit.space/dopamine).
+
+If you are following this guide using iloader, you should just proceed as normal.
+
+:::
 
 ### Installing the application
 
 1. Plug your iOS/iPadOS device into your computer
     - Make sure your computer is trusted and allowed to view the contents of your device
-1. Open PlumeImpactor
-1. Go to `Settings` -> `Sign In`
-1. Enter in your Apple Account and Password
-1. Close the Settings and Sign In windows
-1. Drag and drop the Dopamine `.ipa` file into PlumeImpactor
-1. Click `Install`
+1. Open iloader
+1. Select the device that you are trying to sideload Dopamine to, then click `Next`
+1. Enter in your Apple Account and Password, then click `Login`
+    - If you are planning to use iloader to sideload on a different device, it is also recommended to toggle on `Save Credentials` before logging in
+1. Click `Dopamine`, then click `Install App`
 
-The app will now install to your iOS/iPadOS device.
+The Dopamine app will now install to your iOS/iPadOS device.
 
 ::: tip
 
-Once Dopamine is successfully installed, a computer is no longer required for the remainder of this guide.
+Once Dopamine is successfully installed, a computer will only be needed to keep the Dopamine app signed after 7 days.
 
 :::
 
@@ -85,7 +91,7 @@ The Dopamine application can now be opened from home screen.
 
 If you're on iOS/iPadOS 16.0 or later, and did not use jailbreaks.app to install Dopamine, you'll also need to enable Developer Mode.
 
-To do so, go into `Settings` -> `Privacy & Security` and then scroll down until you see `Developer Mode`, tap that option, toggle Developer Mode on, and follow the on-screen instructions
+To do so, go into `Settings` -> `Privacy & Security` and then scroll down until you see `Developer Mode`, tap that option, toggle Developer Mode on, and follow the on-screen instructions.
 
 :::
 
@@ -110,12 +116,6 @@ If your device needs this additional step, you will need to redo steps 2 and 3 o
 
 :::
 
-::: warning
-
-If your device has a replacement screen, there is a chance (*especially if the screen is of low quality*) that the touchscreen **will not work** after userspace rebooting into a jailbroken state. This is **not** a Dopamine issue, and can only be fixed by getting a better screen replacement.
-
-:::
-
 ::: tip
 
 If the app or your device crashes/restarts unexpectedly and the jailbreak isn't installed, simply try rebooting and running the exploit again until it does work.
@@ -124,7 +124,7 @@ If the app or your device crashes/restarts unexpectedly and the jailbreak isn't 
 
 Sileo should now be installed on your home screen. You can use Sileo to install <router-link to="/faq/#what-are-tweaks">tweaks</router-link>, themes and more.
 
-While you are now jailbroken at this point, we need to both update and install some packages so that we're able to both update other packages and have stuff work properly
+While you are now jailbroken at this point, we need to both install some packages so that we're able to both update other packages and have stuff work properly
 
 ## Installing necessary software
 

@@ -19,7 +19,7 @@ Chimera is capable of jailbreaking all devices on iOS 12.0 to 12.1.2 and A7 to A
 
 Due to how semi-untethered jailbreaks work, if you are using an A11 or newer device, the app will need to be <router-link to="/resigning-apps">re-signed</router-link> once every 7 days.
 
-We will use PlumeImpactor to install the Chimera jailbreak application to your iOS device for use in the next step.
+We will use iloader to install the Chimera jailbreak application to your iOS device for use in the next step.
 
 ::: warning
 
@@ -47,7 +47,7 @@ Chimera is currently signed at <a href="https://jailbreaks.app/" target="_blank"
 
 - The latest release of [Chimera](https://chimera.coolstar.org/)
     - A7 or A8(X) devices running either 12.3.x or 12.4.1 to 12.5.8 are recommended to use [Chimera patched with chimera_patch](https://jailbreaks.app/cdn/ipas/ChimeraPatch-resigned.ipa) for improved success rates. 
-- The latest version of [PlumeImpactor](https://github.com/khcrysalis/PlumeImpactor/releases/latest)
+- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.0)
 - The latest version of [iTunes](https://www.apple.com/itunes/download/win64) if on Windows.
 
 ::: danger
@@ -62,14 +62,14 @@ The unofficial build is **completely unnecessary** on newer (A9 and later) devic
 
 1. Plug your iOS device into your computer
     - Make sure your computer is trusted and allowed to view the contents of your device
-1. Open PlumeImpactor
-1. Go to `Settings` -> `Sign In`
-1. Enter in your Apple Account and Password
-1. Close the Settings and Sign In windows
-1. Drag and drop the Chimera `.ipa` file into PlumeImpactor
-1. Click `Install`
+1. Open iloader
+1. Select the device that you are trying to sideload Amethyst to, then click `Next`
+1. Enter in your Apple Account and Password, then click `Login`
+    - If you are planning to use iloader to sideload on a different device, it is also recommended to toggle on `Save Credentials` before logging in
+1. Drag and drop the Chimera `.ipa` file into iloader
+1. Click `Install App`
 
-The app will now install to your iOS device.
+The Chimera app will now install to your iOS device.
 
 ## Trusting the application
 

@@ -24,7 +24,7 @@ Note that the sockH3lix jailbreak is not “persistent” (meaning it does not r
 
 Due to how custom applications are installed to the device, in most cases you will need to reinstall the h3lix jailbreak application to your device every 7 days from your computer.
 
-We will use PlumeImpactor to install the application to your device.
+We will use iloader to install the application to your device.
 
 ::: warning
 
@@ -35,21 +35,21 @@ iPhone 5's using this jailbreak may run into an issue where tweaks will not load
 ## Downloads
 
 - The latest version of [sockH3lix](https://github.com/SongXiaoXi/sockH3lix/releases/latest)
-- The latest version of [PlumeImpactor](https://github.com/khcrysalis/PlumeImpactor/releases/latest)
+- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.0)
 - The latest version of [iTunes](https://www.apple.com/itunes/download/win64) if on Windows.
 
 ## Installing the application
 
 1. Plug your iOS device into your computer
     - Make sure your computer is trusted and allowed to view the contents of your device
-1. Open PlumeImpactor
-1. Go to `Settings` -> `Sign In`
-1. Enter in your Apple Account and Password
-1. Close the Settings and Sign In windows
-1. Drag and drop the sockh3lix `.ipa` file into PlumeImpactor
-1. Click `Install`
+1. Open iloader
+1. Select the device that you are trying to sideload Amethyst to, then click `Next`
+1. Enter in your Apple Account and Password, then click `Login`
+    - If you are planning to use iloader to sideload on a different device, it is also recommended to toggle on `Save Credentials` before logging in
+1. Drag and drop the sockH3lix `.ipa` file into iloader
+1. Click `Install App`
 
-The app will now install to your iOS device.
+The sockH3lix app will now install to your iOS device.
 
 ## Trusting the application
 

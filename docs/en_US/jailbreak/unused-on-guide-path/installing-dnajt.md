@@ -12,7 +12,7 @@ Def1nit3lyN0tAJa1lbr3akTool is a <router-link to="/types-of-jailbreak/#semi-unte
 
 The tool is capable of jailbreaking A11 and earlier devices on iOS/iPadOS versions 16.0 to 16.6.1.
 
-We will first use PlumeImpactor to sideload TrollInstallerX, then use TrollInstallerX to install TrollStore, and then install Def1nit3lyN0tAJa1lbr3akTool from there.
+We will first use iloader to sideload TrollInstallerX, then use TrollInstallerX to install TrollStore, and then install Def1nit3lyN0tAJa1lbr3akTool from there.
 
 ::: warning
 
@@ -30,30 +30,44 @@ If you are using *rootless* palera1n, while you won't have to do anything, note 
 TrollInstallerX is currently signed at <a href="https://jailbreaks.app/" target="_blank">jailbreaks.app</a> for easy installation without a computer.
 </p></div>
 
-- The latest version of [PlumeImpactor](https://github.com/khcrysalis/PlumeImpactor/releases/latest)
+- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.0)
 - The latest version of [iTunes](https://www.apple.com/itunes/download/win64) if on Windows.
-- The latest version of [TrollInstallerX](https://github.com/alfiecg24/TrollInstallerX/releases/latest/download/TrollInstallerX.ipa)
+
+::: details (Alternative) Direct TrollInstallerX Download
+
+While iloader will automatically download the latest version of TrollInstallerX when you sideload it, if you are choosing to use a different sideloading utility to install TrollInstallerX, you'll need to manually download the latest version of [TrollInstallerX](https://github.com/alfiecg24/TrollInstallerX/releases/latest/).
+
+If you are following this guide using iloader, you should just proceed as normal.
+
+:::
 
 ### Installing the application
 
-1. Plug your iOS device into your computer
+1. Plug your iOS/iPadOS device into your computer
     - Make sure your computer is trusted and allowed to view the contents of your device
-1. Open PlumeImpactor
-1. Go to `Settings` -> `Sign In`
-1. Enter in your Apple Account and Password
-1. Close the Settings and Sign In windows
-1. Drag and drop the Def1nit3lyN0tAJa1lbr3akTool `.ipa` file into PlumeImpactor
-1. Click `Install`
+1. Open iloader
+1. Select the device that you are trying to sideload TrollInstallerX to, then click `Next`
+1. Enter in your Apple Account and Password, then click `Login`
+    - If you are planning to use iloader to sideload on a different device, it is also recommended to toggle on `Save Credentials` before logging in
+1. Click `TrollInstallerX`, then click `Install App`
 
-The app will now install to your iOS device.
+The app will now install to your iOS/iPadOS device.
 
 ### Trusting the application
 
-1. Go to `Settings` -> `General` -> `Device Management` -> `<Your Apple Account>`
+1. Go to `Settings` -> `General` -> `Device Management` -> `<Your Apple ID>`
     - Depending on your usage, `Device Management` may be labeled `Profiles and Device Management`
-1. Tap `Trust "<Your Apple Account>"`
+1. Tap `Trust "<Your Apple ID>"`
 
 The TrollInstallerX application can now be opened from home screen.
+
+::: danger
+
+If you're on iOS 16.0 or later, and did not use jailbreaks.app to install TrollInstallerX, you'll also need to enable Developer Mode.
+
+To do so, go into `Settings` -> `Privacy & Security` and then scroll down until you see `Developer Mode`, tap that option, toggle Developer Mode on, and follow the on-screen instructions
+
+:::
 
 ### Installing TrollStore
 

@@ -20,7 +20,7 @@ The tool is compatible with jailbreaking devices on iOS versions from 11.0 to 11
 
 Due to how semi-untethered jailbreaks work, the app will need to be <router-link to="/resigning-apps">re-signed</router-link> once every 7 days.
 
-We will use PlumeImpactor to install the Electra application to your iOS device for use in the next step.
+We will use iloader to install the Electra application to your iOS device for use in the next step.
 
 ::: warning
 
@@ -34,22 +34,28 @@ If you are already jailbroken with unc0ver, make sure to properly [remove it](/r
 Electra is currently signed at <a href="https://jailbreaks.app/" target="_blank">jailbreaks.app</a> for easy installation without a computer.
 </p></div>
 
-- The latest version of [Electra](https://coolstar.org/electra/)
-- The latest version of [PlumeImpactor](https://github.com/khcrysalis/PlumeImpactor/releases/latest)
+- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.0)
 - The latest version of [iTunes](https://www.apple.com/itunes/download/win64) if on Windows.
 
-## Installing the application
+::: details (Alternative) Direct Electra Download
+
+While iloader will automatically download the latest version of Electra when you sideload it, if you are choosing to use a different sideloading utility to install Electra, you'll need to manually download the latest version of [Electra](https://coolstar.org/electra/).
+
+If you are following this guide using iloader, you should just proceed as normal.
+
+:::
+
+### Installing the application
 
 1. Plug your iOS device into your computer
     - Make sure your computer is trusted and allowed to view the contents of your device
-1. Open PlumeImpactor
-1. Go to `Settings` -> `Sign In`
-1. Enter in your Apple Account and Password
-1. Close the Settings and Sign In windows
-1. Drag and drop the Electra `.ipa` file into PlumeImpactor
-1. Click `Install`
+1. Open iloader
+1. Select the device that you are trying to sideload Electra to, then click `Next`
+1. Enter in your Apple Account and Password, then click `Login`
+    - If you are planning to use iloader to sideload on a different device, it is also recommended to toggle on `Save Credentials` before logging in
+1. Click `Electra`, then click `Install App`
 
-The app will now install to your iOS device.
+The Electra app will now install to your iOS device.
 
 ## Trusting the application
 

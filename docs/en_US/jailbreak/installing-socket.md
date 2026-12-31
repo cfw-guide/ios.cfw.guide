@@ -16,7 +16,7 @@ Socket is capable of jailbreaking every 32-bit iOS device on firmware version 10
 
 Socket is generally an <router-link to="/types-of-jailbreak/#untethered-jailbreaks">untethered jailbreak</router-link>, meaning it only requires the exploit to be run once, whether through a website, an app, or a computer.
 
-We will use PlumeImpactor to install the application to your device.
+We will use iloader to install the application to your device.
 
 ::: danger
 
@@ -29,26 +29,33 @@ Note that if you are using firmware versions 10.0.1 to 10.3.1, or are using an i
 :::
 
 ## Downloads
+
 <div class="custom-container tip" id="ifJailbreaksAppSigned"><p>
-Socket is currently signed at <a href="https://jailbreaks.app/legacy.html" target="_blank">jailbreaks.app</a> for easy installation without a computer.
+Socket is currently signed at <a href="https://jailbreaks.app/" target="_blank">jailbreaks.app</a> for easy installation without a computer.
 </p></div>
 
-- The latest version of [Socket](https://github.com/staturnzz/socket/releases)
-- The latest version of [PlumeImpactor](https://github.com/khcrysalis/PlumeImpactor/releases/latest)
+- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.0)
 - The latest version of [iTunes](https://www.apple.com/itunes/download/win64) if on Windows.
 
-## Installing the application
+::: details (Alternative) Direct Socket Download
+
+While iloader will automatically download the latest version of Socket when you sideload it, if you are choosing to use a different sideloading utility to install Socket, you'll need to manually download the latest version of [Socket](https://github.com/staturnzz/socket/releases).
+
+If you are following this guide using iloader, you should just proceed as normal.
+
+:::
+
+### Installing the application
 
 1. Plug your iOS device into your computer
     - Make sure your computer is trusted and allowed to view the contents of your device
-1. Open PlumeImpactor
-1. Go to `Settings` -> `Sign In`
-1. Enter in your Apple Account and Password
-1. Close the Settings and Sign In windows
-1. Drag and drop the Socket `.ipa` file into PlumeImpactor
-1. Click `Install`
+1. Open iloader
+1. Select the device that you are trying to sideload Socket to, then click `Next`
+1. Enter in your Apple Account and Password, then click `Login`
+    - If you are planning to use iloader to sideload on a different device, it is also recommended to toggle on `Save Credentials` before logging in
+1. Click `Socket`, then click `Install App`
 
-The app will now install to your iOS device.
+The Socket app will now install to your iOS device.
 
 ## Trusting the application
 
