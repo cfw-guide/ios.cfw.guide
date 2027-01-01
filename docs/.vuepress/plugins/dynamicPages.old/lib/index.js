@@ -29,7 +29,7 @@ module.exports = function(themeLocale, localePath) {
       const fm = page.frontmatter
       if (!fm.hasOwnProperty('pkgman') || fm.pkgman == 'none') continue
       ret.push({
-        path: page.path.replace('index.html', '').replace('.html','\/') + `using-${fm.pkgman}.html`,
+        path: page.path.replace('index.html', '').replace('.html','\/') + `using-${fm.pkgman.replace(/^\w/, c => c.toLowerCase())}.html`,
         frontmatter: {
           lang: fm.lang,
           title: `Using ${fm.pkgman.replace(/^\w/, c => c.toUpperCase())}`,
@@ -38,7 +38,7 @@ module.exports = function(themeLocale, localePath) {
           lastUpdated: false,
           contributors: false,
         },
-        content: `!!!include(./docs/${fm.lang}/include/using-${fm.pkgman}.md)!!!`
+        content: `!!!include(./docs/${fm.lang}/include/using-${fm.pkgman.replace(/^\w/, c => c.toLowerCase())}.md)!!!`
       })
     }
     return ret;
