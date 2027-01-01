@@ -19,4 +19,4 @@ Se si è su iOS 9 o successivi, continua con <router-link to="/installing-zebra"
 
 :::
 
-!!!include(./docs/en_US/include/using-cydia.md)!!!
+!!!include(./docs/it_IT/include/using-cydia.md)!!!

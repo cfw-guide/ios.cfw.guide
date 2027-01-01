@@ -45,11 +45,11 @@ I dispositivi A7 probabilmente falliranno nell'eseguire il jailbreak con Odyssey
 
 :::
 
-!!!include(./docs/en_US/jailbreak/checkra1n/include/semi-tethered.md)!!!
+!!!include(./docs/it_IT/jailbreak/checkra1n/include/semi-tethered.md)!!!
 
 Odysseyn1x è una distro Linux avviabile tramite live-booting che consente di eseguire rapidamente checkra1n su un dispositivo compatibile. checkra1n è un tool in grado di eseguire il Jailbreak di milioni di dispositivi iOS con un SoC A7-A11 su firmware 12.0-14.8.1.
 
-!!!include(./docs/en_US/jailbreak/checkra1n/include/odysseyra1n-explanation.md)!!!
+!!!include(./docs/it_IT/jailbreak/checkra1n/include/odysseyra1n-explanation.md)!!!
 
 I dispositivi A11con iOS 14 non consentono di utilizzare la funzionalità SEP mentre si è jailbroken. Le funzionalità SEP comprendono funzioni come un codice di sblocco, Face ID/Touch ID e Apple Pay.
 
@@ -131,5 +131,5 @@ I seguenti passaggi devono essere eseguiti solo una volta e sono opzionali ma al
 4. Sileo dovrebbe installarsi sul dispositivo
 5. Non chiudere Odysseyn1x siccome sarà necessario ri-eseguire il jailbreak fra pochi minuti
 
-!!!include(./docs/en_US/jailbreak/checkra1n/include/no-loader.md)!!!
-!!!include(./docs/en_US/jailbreak/checkra1n/include/end-of-page.md)!!!
+!!!include(./docs/it_IT/jailbreak/checkra1n/include/no-loader.md)!!!
+!!!include(./docs/it_IT/jailbreak/checkra1n/include/end-of-page.md)!!!
