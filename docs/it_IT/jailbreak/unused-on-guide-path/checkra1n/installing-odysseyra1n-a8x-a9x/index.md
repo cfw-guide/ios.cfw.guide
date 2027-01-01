@@ -13,11 +13,11 @@ extra_contributors:
   - zachary7829
 ---
 
-!!!include(./docs/en_US/jailbreak/checkra1n/include/semi-tethered.md)!!!
+!!!include(./docs/it_IT/jailbreak/checkra1n/include/semi-tethered.md)!!!
 
 checkra1n è un tool in grado di eseguire il Jailbreak di milioni di dispositivi iOS con un SoC A7-A11 su firmware 12.0-14.8.1. Al momento è compatibile solo con macOS e Linux. Una versione di Windows è prevista per il rilascio in futuro.
 
-!!!include(./docs/en_US/jailbreak/checkra1n/include/odysseyra1n-explanation.md)!!!
+!!!include(./docs/it_IT/jailbreak/checkra1n/include/odysseyra1n-explanation.md)!!!
 
 Sui dispositivi A8X e A9X non è possibile utilizzare checkra1n 0.12.4 (richiesto per 14.5-14.8.1) senza l'uso di una versione di pongoOS personalizzata e checkra1n in modalità CLI.
 

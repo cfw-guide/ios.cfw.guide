@@ -80,4 +80,4 @@ Se preferisci, invece di eseguire lo script sul tuo computer, puoi eseguire lo s
    - Arch Linux: `pacman -S libusbmuxd`
 4. Installa lo script di Odysseyra1n incollando ed eseguendo il seguente comando: `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/coolstar/Odyssey-bootstrap/master/procursus-deploy-linux-macos.sh)"`
 
-!!!include(./docs/en_US/jailbreak/checkra1n/include/end-of-page.md)!!!
+!!!include(./docs/it_IT/jailbreak/checkra1n/include/end-of-page.md)!!!

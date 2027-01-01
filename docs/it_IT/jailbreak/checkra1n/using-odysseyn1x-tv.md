@@ -38,7 +38,7 @@ If you are using a computer with an AMD Ryzen CPU, you will likely run into issu
 
 :::
 
-!!!include(./docs/en_US/jailbreak/checkra1n/include/semi-tethered.md)!!!
+!!!include(./docs/it_IT/jailbreak/checkra1n/include/semi-tethered.md)!!!
 
 Odysseyn1x is a live bootable Linux environment that allows you to quickly run checkra1n on a compatible device. checkra1n is capable of jailbreaking the Apple TV HD and Apple TV 4K (1st Generation) on firmwares 12.0 to 14.7.
 

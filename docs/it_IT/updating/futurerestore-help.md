@@ -24,7 +24,7 @@ Questo è un errore comune nella quale potresti imbatterti durante l'utilizzo di
 1. Scollega e ricollega il tuo dispositivo
 1. Cerca un qualsiasi dispositivo e driver Apple su gestione dispositivi e disinstallali
 1. Disconnetti il tuo dispositivo
-1. Installa il file iTunes `.exe` da [apple.com](https://support.apple.com/kb/DL1816?locale=en_US)
+1. Installa il file iTunes `.exe` da [apple.com](https://support.apple.com/kb/DL1816?locale=it_IT)
 1. Avvia il dispositivo in [Modalità di Recupero](https://www.howtogeek.com/396530/how-to-put-your-iphone-or-ipad-into-recovery-mode/) e collegalo al tuo computer
 1. Disinstalla il driver e il software di iBoot (Recovery) da Gestione Dispositivi
 1. Esegui di nuovo FutureRestore
