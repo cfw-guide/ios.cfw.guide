@@ -35,7 +35,7 @@ iPhone 5's using this jailbreak may run into an issue where tweaks will not load
 ## Downloads
 
 - The latest version of [sockH3lix](https://github.com/SongXiaoXi/sockH3lix/releases/latest)
-- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.0)
+- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.1)
 - The latest version of [iTunes](https://www.apple.com/itunes/download/win64) if on Windows.
 
 ## Installing the application

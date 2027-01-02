@@ -47,7 +47,7 @@ Chimera is currently signed at <a href="https://jailbreaks.app/" target="_blank"
 
 - The latest release of [Chimera](https://chimera.coolstar.org/)
     - A7 or A8(X) devices running either 12.3.x or 12.4.1 to 12.5.8 are recommended to use [Chimera patched with chimera_patch](https://jailbreaks.app/cdn/ipas/ChimeraPatch-resigned.ipa) for improved success rates. 
-- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.0)
+- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.1)
 - The latest version of [iTunes](https://www.apple.com/itunes/download/win64) if on Windows.
 
 ::: danger

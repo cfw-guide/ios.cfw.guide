@@ -30,7 +30,7 @@ We will use the iloader tool to install the doubleh3lix jailbreak application to
 ## Downloads
 
 - The latest version of [doubleh3lix](https://doubleh3lix.tihmstar.net/ipa/doubleH3lix-RC8.ipa)
-- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.0)
+- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.1)
 - The latest version of [iTunes](https://www.apple.com/itunes/download/win64) if on Windows.
 
 ## Installing the application

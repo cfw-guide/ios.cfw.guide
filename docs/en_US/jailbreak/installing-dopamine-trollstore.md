@@ -211,7 +211,7 @@ Unless jailbreaks.app is signed, this section requires a computer.
 TrollInstallerX is currently signed at <a href="https://jailbreaks.app/" target="_blank">jailbreaks.app</a> for easy installation without a computer.
 </p></div>
 
-- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.0)
+- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.1)
 - The latest version of [iTunes](https://www.apple.com/itunes/download/win64) if on Windows.
 
 ::: details (Alternative) Direct TrollInstallerX Download
@@ -348,7 +348,7 @@ This section requires a computer.
 
 ### Requirements
 
-- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.0)
+- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.1)
 - The latest version of [iTunes](https://www.apple.com/itunes/download/win64) if on Windows.
 
 ::: details (Alternative) Direct TrollInstallerMDC Download

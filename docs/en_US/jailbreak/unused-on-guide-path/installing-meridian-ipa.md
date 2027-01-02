@@ -30,7 +30,7 @@ We will use the iloader tool to install the Meridian jailbreak application to yo
 ## Downloads
 
 - The latest version of [Meridian](https://github.com/PsychoTea/MeridianJB/releases/download/v0.9-007/Meridian-v0.9-007.ipa)
-- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.0)
+- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.1)
 - The latest version of [iTunes](https://www.apple.com/itunes/download/win64) if on Windows.
 
 ## Installing the application

@@ -28,7 +28,7 @@ If you **are** using an A8(X) iPad on 15.7.2 to 15.8.6, you can either:
 - A device running iOS/iPadOS 14.0 to 15.8.6
 - The Tips app installed to your device
 - The latest version of [TrollMisaka](https://github.com/straight-tamago/TrollMisaka/releases/latest)
-- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.0)
+- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.1)
 - The latest version of [iTunes](https://www.apple.com/itunes/download/win64) if on Windows.
 
 ## Installing the application

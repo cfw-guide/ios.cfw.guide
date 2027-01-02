@@ -14,7 +14,7 @@ extra_contributors:
 
 - A device running iOS/iPadOS 15.0 to 15.7.1 or 16.0 to 16.1.2
 - The Tips app installed to your device
-- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.0)
+- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.1)
 - The latest version of [iTunes](https://www.apple.com/itunes/download/win64) if on Windows.
 
 ::: details (Alternative) Direct TrollInstallerMDC Download

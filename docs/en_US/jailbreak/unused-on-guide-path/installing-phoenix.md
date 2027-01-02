@@ -26,7 +26,7 @@ We will use the iloader tool to install the Phœnix jailbreak application to you
 ## Downloads
 
 - The latest version of [Phœnix](https://phoenixpwn.com/)
-- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.0)
+- The latest version of [iloader](https://github.com/nab138/iloader/releases/tag/next-v0.2.1)
 - The latest version of [iTunes](https://www.apple.com/itunes/download/win64) if on Windows.
 
 ## Installing the application
